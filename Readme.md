@@ -23,7 +23,7 @@ Every single Power ever existed in the universe who has done good.
 Publicly available source code under [licence.md](licence.md) (non-OSI share-alike; commercial source-code use allowed; software resale prohibited).
 
 - **Individuals (personal use, no renewal):** Spend **USD 11+** (no upper limit) via bank transfer once in ascending order: (1) sister, (2) extra personal loan repayment, (3) parents, (4) family in need, (5) state treasury, (6) country treasury, or (7) any individual in need.
-- **Enterprises & Commercial Users (unlimited instances, annual renewal):** Transfer **USD 11+** (no upper limit) via bank transfer to an **unrelated living individual** every **12 months**.
+- **Enterprises & Commercial Users (one contribution per legal entity, unlimited instances):** One qualifying **USD 11+** (no upper limit) bank transfer to an **unrelated living individual** every **12 months** covers the **entire licensed legal entity**—including **unlimited internal servers, installations, users, and deployments** (not per server or user), as well as hosted/SaaS services accessed remotely by customers. Separate legal entities (such as clients installing or operating their own deployments) require independent licenses.
 - **Rules:** No NGO/charity/intermediary donations. No selling, leasing, or sublicensing the software itself (paid professional services and compatible hardware are allowed under [https://urmic.org/noc/](https://urmic.org/noc/)). Failure to fulfill the required contribution means **no license is granted** and use is a **copyright violation**. Read [licence.md](licence.md) for all legal terms.
 
 ---

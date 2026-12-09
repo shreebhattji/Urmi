@@ -61,8 +61,8 @@ Subject strictly to **Your prior and continuing fulfillment of the Mandatory Con
 - **Distribution (Share-Alike):** Copy and redistribute exact copies of the Work or Derivative Works strictly under **Section 6** and **Section 7**.
 
 ### 3.2 Clarification: Non-Transferability vs. Redistribution
-- **License Rights Are Personal and Non-Transferable:** Your license grant (and the compliance credit of any Mandatory Contribution You made) applies solely to You (or Your licensed Enterprise organization) and may **not** be assigned, sold, leased, sublicensed, or transferred to another person, third-party client, or separate unaffiliated organization.
-- **Redistribution Grants a Fresh Conditional License to Recipients:** Distributing copies of the Work or Derivative Works under Section 6.2 passes along the software under this License—it does **not** transfer Your own license. Instead, each recipient receives a **separate, independent conditional license offer directly from the Licensor**, which takes effect only if and when that recipient independently satisfies **Section 4**.
+- **License Rights Are Non-Transferable:** Your license grant applies strictly to **You** (for Individual Licensees) or **Your licensed Enterprise legal entity** (for Enterprise Licensees), subject to the applicable individual or enterprise contribution conditions in **Section 4**. For Enterprise Licensees, the grant covers **unlimited internal instances** within that licensed legal entity during each active 12-month term as provided in **Section 5**. Your license grant (and the compliance credit of any Mandatory Contribution You made) may **not** be assigned, sold, leased, sublicensed, or transferred to another person, third-party client, or separate legal entity.
+- **Redistribution Grants a Fresh Conditional License to Recipients:** Distributing copies of the Work or Derivative Works under Section 6.2 passes along the software under this License—it does **not** transfer Your own license. Instead, each recipient legal entity or individual receives a **separate, independent conditional license offer directly from the Licensor**, which takes effect only if and when that recipient independently satisfies **Section 4**.
 
 ### 3.3 Condition Precedent — Failure to Spend Constitutes Copyright Infringement
 **Completion of the Mandatory Contribution of USD 11.00 or more via qualifying bank transfer (Section 4)—including timely annual renewal for Enterprise Licensees under Section 4.3—is an express condition precedent and substantive limitation on the scope of the copyright license grant, and not merely an independent contractual covenant.**
@@ -98,7 +98,9 @@ To license the Work across **UNLIMITED instances** for an **annual term of twelv
 4. **Enterprise Compliance Screening:** Enterprise Licensees may conduct standard **anti-bribery/anti-corruption (ABAC), sanctions, PEP, and AML/KYC verification** on the recipient Unrelated Individual prior to executing the bank transfer.
 
 ### 4.4 Individual (Natural Person) Licensees ONLY (Personal Use — No Renewal)
-*The following ascending-order options (1 through 7) apply **strictly and exclusively to Individual Licensees** using the Work personally—**not** to Enterprise or Commercial Licensees.* An Individual Licensee must complete one verifiable **USD 11.00 or more (no upper limit) bank transfer** in **ascending priority order (1 through 7)** as applicable (with **no NGO donations** permitted). **Once completed by an Individual Licensee, no annual renewal is required for that individual’s ongoing personal use**:
+*The following ascending-order options (1 through 7) apply **strictly and exclusively to Individual Licensees** using the Work personally—**not** to Enterprise or Commercial Licensees.* An Individual Licensee must complete one verifiable **USD 11.00 or more (no upper limit) bank transfer** in **ascending priority order (1 through 7)** as applicable (with **no NGO donations** permitted). **Once completed by an Individual Licensee, no annual renewal is required for that individual’s ongoing personal use.**
+
+**Priority Fallback Rule:** *Where an earlier-priority recipient does not exist, is unavailable, is legally ineligible, or cannot receive a qualifying transfer because of the rolling 12-month recipient restriction (Section 4.1), the Individual Licensee may proceed to the next applicable priority in ascending order.*
 
 1. **Sister:** If You have a sister, transfer **USD 11.00 or more** by bank transfer directly to her.
 2. **Personal Loan Repayment (Individual-Only Exception):** If You have an existing personal loan, repay **USD 11.00 or more extra** by bank transfer directly toward that loan principal/balance.
@@ -134,14 +136,22 @@ While an Enterprise Licensee’s annual 12-month Mandatory Contribution (Section
 - Inspect, compile, modify, integrate, and execute the source code commercially across unlimited instances; and
 - Develop internal Derivative Works and integrations for internal business operations, SaaS/hosted customer operations, or enterprise production, **without any obligation to publish internal-only modifications** that are not distributed externally.
 
-### 6.2 Share-Alike Redistribution Rules & Non-OSI Classification
+### 6.2 Share-Alike Redistribution Rules, Third-Party Scope & Non-OSI Classification
 *Note on Classification:* This License governs **Publicly Available Source Code Under the Urmi Licence (UYMH v2.0)** with permanent same-license share-alike redistribution rules. Because it prohibits commercial software resale and requires a mandatory contribution (and annual renewal for Enterprise Licensees), **it is not an Open Source Initiative (OSI) Open Source Definition license**.
 
 If You distribute or transfer the Work or any Derivative Work externally to third parties or clients:
-1. **Same-License Mandate:** The Work and all Derivative Works must **always remain licensed exclusively under this Urmi “You Happy – Me Happy” License (UYMH v2.0)**. Relicensing under any proprietary or other open-source license is strictly prohibited.
+1. **Same-License Mandate (Licensor-Owned Materials & Qualifying Derivatives Only):** The Work and all Derivative Works must **always remain licensed exclusively under this Urmi “You Happy – Me Happy” License (UYMH v2.0)**. Relicensing under any proprietary or other open-source license is strictly prohibited. **Clarification for Third-Party Components:** This share-alike mandate applies strictly to **Licensor-owned materials (`Work`) and qualifying `Derivative Works` thereof**—it does **not** apply to independent third-party libraries, codecs, frameworks, or components distributed alongside or linked with the Work, which remain governed exclusively by their own original licenses under **Section 8.1**.
 2. **Required Notices:** Every distributed copy must include an unmodified copy of this License (`licence.md`), all original copyright and attribution notices, and links to `https://github.com/shreebhattji/Urmi` and `https://urmic.org/noc/`.
 3. **Modification Notices:** Modified files must bear clear notices indicating the changes made and the date of modification.
-4. **Independent Recipient Compliance (No License Transfer):** Redistribution does not transfer Your license to the recipient. Each external recipient/client deploying or running the Work must independently satisfy **Section 4** (Individual License under Section 4.4, or Enterprise annual USD 11.00+ transfer to an Unrelated Individual under Section 4.3) before use.
+4. **Independent Recipient Compliance & SaaS / Hosted Services Distinction:** Redistribution does not transfer Your license to the recipient. Whether a third-party customer or client requires an independent license under **Section 4** depends strictly on how the Work is delivered or operated:
+
+| Situation | Independent Customer License Required? |
+|---|---|
+| Customer accesses a hosted service / SaaS remotely | **Not required** solely for remote access |
+| Service provider hosts software on its own infrastructure | **Covered by provider’s Enterprise License** |
+| Customer receives and installs a software copy | **Required** (under Section 4 before use) |
+| Customer operates its own deployment (own servers, VMs, cloud, or devices) | **Required** (under Section 4 before use) |
+| Software is redistributed to another legal entity | **Recipient legal entity needs an independent license** |
 
 ---
 
@@ -171,16 +181,15 @@ Service Providers operate strictly as independent businesses and bear sole respo
 ### 8.1 Ownership Retained & Carve-Out for Third-Party Components
 Copyright ownership and intellectual-property retention under this License apply **solely to original materials owned or controlled by the Licensor**. Any third-party libraries, dependencies, frameworks, tools, configurations, or components included with, linked by, or referenced alongside the Work remain the exclusive property of their respective copyright holders and remain governed by their own applicable licenses.
 
-### 8.2 Enterprise Cure Procedure for Good-Faith Administrative and Renewal Errors
-Where an Enterprise Licensee or Service Provider maintains good-faith compliance processes (Section 4.3 / Section 7.3), if an **inadvertent administrative, clerical, or renewal error** occurs—such as:
-- A missed or delayed annual 12-month renewal transfer under Section 4.3;
-- A returned or failed bank transfer; or
-- An **accidental clerical or formatting omission on an invoice under Section 7.3** (for example, omitting the Urmi Licence disclosure line on an honest hardware/services invoice where no fee was charged for the software itself)—
+### 8.2 Enterprise Cure Procedure for Good-Faith Administrative, Renewal, and Invoice Errors
+Where an Enterprise Licensee or Service Provider maintains good-faith compliance processes (Section 4.3 / Section 7.3), the Licensor shall deliver written notice identifying any inadvertent discrepancy, and the Enterprise Licensee or Service Provider shall have **thirty (30) calendar days** from receipt of written notice to complete the applicable correction below:
 
-then the following cure procedure applies:
-1. **Written Notice:** The Licensor shall deliver written notice to the Enterprise Licensee or Service Provider identifying the specific lapse, discrepancy, or invoice omission;
-2. **30-Day Cure Period:** The Enterprise Licensee or Service Provider shall have **thirty (30) calendar days** from receipt of written notice to fully cure the discrepancy by completing the required **USD 11.00+ bank transfer** to an Unrelated Individual under Section 4.3 (or ceasing all use of the Work), or issuing a corrected/amended invoice and written disclosure to the customer for an accidental Section 7.3 omission, and delivering documented cure confirmation to the Licensor;
-3. **Explicit Legal Effect of Timely Cure (Prospective Validity & Limited Retroactive Waiver):** Upon full and timely cure within 30 calendar days, **(a)** the Enterprise License shall be validly active for the resulting 12-month term (measured from the original due date or cure date as specified), and **(b)** solely for that specific cured discrepancy, the Licensor grants a **retroactive waiver and ratification covering the inadvertent pre-cure period** so no copyright-infringement liability attaches to the cured error. Conversely, if the discrepancy is **not fully cured within 30 calendar days**, **no retroactive license or waiver applies**, and the entire period of unauthorized or expired use remains unlicensed copyright infringement.
+1. **Cure Path A — Missed Annual Renewal or Failed / Returned Contribution Payment:**
+   - **Required Action:** Complete the qualifying **USD 11.00+ bank transfer** to an Unrelated Individual under Section 4.3 (or permanently cease all use and delete all copies of the Work) and deliver documented cure confirmation to the Licensor within 30 calendar days.
+   - **Exact 12-Month Term Date:** Upon timely cure of a **missed or delayed annual renewal**, the renewed 12-month Enterprise term is measured continuously from the **original expiration/due date** of the prior 12-month term (not shifted forward to the cure date). Upon timely cure of an **initial failed or returned payment** where no prior active term existed, the 12-month term begins on the date of the cured qualifying bank transfer.
+2. **Cure Path B — Accidental Clerical or Formatting Invoice Omission (Section 7.3):**
+   - **Required Action:** Where no fee was charged for the software itself and the underlying license contribution is otherwise compliant, an accidental clerical omission on an invoice (such as inadvertently omitting the Urmi Licence disclosure statement on an honest hardware/services invoice) is cured strictly by **issuing a corrected/amended invoice and written Section 7.3 disclosure to the customer** and providing confirmation to the Licensor within 30 calendar days. **An accidental invoice correction under Cure Path B does NOT require making an additional USD 11.00+ bank transfer.**
+3. **Explicit Legal Effect of Timely Cure (Prospective Validity & Limited Retroactive Waiver):** Upon full and timely completion of Cure Path A or Cure Path B within 30 calendar days, **(a)** the Enterprise License or Service Provider’s compliant status continues in good standing, and **(b)** solely for that specific cured discrepancy, the Licensor grants a **retroactive waiver and ratification covering the inadvertent pre-cure period** so no copyright-infringement liability attaches to the cured error. Conversely, if the discrepancy is **not fully cured within 30 calendar days**, **no retroactive license or waiver applies**, and the entire period of unauthorized or expired use remains unlicensed copyright infringement.
 
 ### 8.3 Immediate Termination for Uncured, Intentional, or Material Breaches
 All rights **terminate automatically and immediately without prior notice or cure period** if:
