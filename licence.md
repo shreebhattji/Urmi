@@ -1,5 +1,5 @@
 # URMI “YOU HAPPY – ME HAPPY” LICENSE (UYMH v2.0)
-## Enterprise & Corporate-Ready Legally Binding Software and Source Code License
+## Publicly Available Source Code License (Enterprise & Corporate-Ready)
 
 **Official License Repository:** https://github.com/shreebhattji/Urmi  
 **Official No Objection Certificate (NOC):** https://urmic.org/noc/  
@@ -37,7 +37,7 @@ If You do not agree to these terms or fail to satisfy any **Condition Precedent*
 
 ## 2. Definitions
 
-1. **“Work”** means the software, source code, object code, executables, libraries, scripts, documentation, configurations, or other copyrightable material licensed under this License.
+1. **“Work”** means the original software, source code, object code, executables, scripts, documentation, configurations, or other copyrightable material owned or controlled by the Licensor and licensed under this License (excluding independent third-party libraries or components, which remain governed by their respective owners and licenses under **Section 8.1**).
 2. **“Derivative Work”** means any modification, compilation, enhancement, adaptation, or software work that incorporates or is derived from the Work or any copyrightable portion of its source code.
 3. **“Copy”** means each active installed, compiled, executed, or deployed unit of the Work (or a Derivative Work) on a single licensed physical machine, embedded board, virtual machine, cloud instance, or container/cluster unit as defined in **Section 5**. (Inactive, non-executing cold archival backups are excluded until restored or activated.)
 4. **“Compute Identifier”** means the authoritative hardware or compute-instance identifier binding a Copy under **Section 5** (specifically: Motherboard ID, CPU ID, Embedded Board/SoC Serial, VM BIOS/System UUID, Cloud Instance ID, or Kubernetes Worker Node / Concurrent Replica Slot ID).
@@ -59,7 +59,7 @@ Subject strictly to **Your prior fulfillment of the Mandatory Contribution (Sect
 
 - **Commercial Source Code Use:** Inspect, compile, modify, integrate, execute, and use the source code and Derivative Works internally or in commercial production environments on that licensed Copy;
 - **Execution & Deployment:** Install, run, and operate that licensed Copy for individual, corporate, enterprise, commercial, institutional, or government operations; and
-- **Distribution (Copyleft):** Copy and redistribute exact copies of the Work or Derivative Works strictly under **Section 6** and **Section 7**.
+- **Distribution (Share-Alike):** Copy and redistribute exact copies of the Work or Derivative Works strictly under **Section 6** and **Section 7**.
 
 ### 3.2 Clarification: Non-Transferability vs. Redistribution
 - **License Rights Are Personal and Non-Transferable:** Your license grant for a Copy (and the compliance credit of any Mandatory Contribution You made) is strictly personal to You and bound to the specific Copy’s Compute Identifier under Section 5. You may **not** assign, sell, lease, sublicense, or transfer Your existing license or contribution credit to another entity or to a replacement system.
@@ -70,7 +70,7 @@ Subject strictly to **Your prior fulfillment of the Mandatory Contribution (Sect
 
 Accordingly:
 - **No License Without Contribution:** If You do not complete the required **USD 11.00 or more** bank transfer for a Copy in accordance with Section 4 (or upon a Compute Identifier change under Section 5 requiring a new Copy contribution), **NO copyright license or permission of any kind is granted for that Copy.**
-- **Actionable Copyright Infringement:** Except as expressly subject to the administrative-error cure procedure in **Section 8.2**, any copying, compilation, installation, execution, commercial use, modification, or distribution of any Copy without prior satisfaction of Section 4 and Section 5 is **unlicensed and constitutes an actionable violation and infringement of copyright** under applicable national copyright laws (including, where applicable, the Indian Copyright Act, 1957) and international copyright treaties (including the Berne Convention and WIPO Copyright Treaty), in addition to a material breach of this License.
+- **Actionable Copyright Infringement:** Except where timely and fully cured (with limited retroactive waiver for that specific discrepancy) under the enterprise administrative-error cure procedure in **Section 8.2**, any copying, compilation, installation, execution, commercial use, modification, or distribution of any Copy without prior satisfaction of Section 4 and Section 5 is **unlicensed and constitutes an actionable violation and infringement of copyright** under applicable national copyright laws (including, where applicable, the Indian Copyright Act, 1957) and international copyright treaties (including the Berne Convention and WIPO Copyright Treaty), in addition to a material breach of this License.
 - **Severability of Compliant Copies (Enterprise Protection):** Non-compliance affecting one specific Copy does not invalidate separate, properly documented Copies for which valid Mandatory Contributions and Compute Identifier bindings (Sections 4–5) have been duly maintained.
 
 ---
@@ -127,37 +127,50 @@ Every **Corporate or Organizational Licensee** has **only one qualifying obligat
 - **Fallback Identifier (CPU ID):** If **no Motherboard ID is available**, that Copy is bound to the physical system’s **CPU ID / physical processor identifier**.
 - **Motherboard or CPU Replacement:** If the physical **Motherboard ID** changes (including **server motherboard replacement**, warranty board swap, or migration to a different physical motherboard)—or if no Motherboard ID is available and the **CPU / CPU ID** changes—that change creates a new hardware target requiring a **new USD 11.00 or more bank transfer** under Section 4.
 
-### 5.2 Raspberry Pi and Embedded Devices (Board / SoC Serial)
-- Embedded platforms (such as **Raspberry Pi**, ARM single-board computers, and IoT appliances) often lack x86 DMI/Motherboard IDs and expose only generic CPU model registers. For such devices, the binding Compute Identifier is the device’s **unique hardware SoC/Board Serial Number** (e.g., fused processor serial, `/proc/device-tree/serial-number`, or OTP hardware serial) if available, or **CPU ID / fused primary hardware MAC** if no board serial exists.
+### 5.2 Raspberry Pi and Embedded Devices (Board Serial / SoC Serial Priority)
+- Embedded platforms (such as **Raspberry Pi**, ARM single-board computers, and IoT appliances) often lack x86 DMI/Motherboard IDs and expose only generic CPU model registers. For such devices, the binding Compute Identifier must follow this strict priority order:
+  1. **Unique hardware board serial** (e.g., mainboard EEPROM/baseboard serial);
+  2. **Unique SoC serial** (e.g., fused/OTP processor serial such as `/proc/device-tree/serial-number` or CPU hardware serial);
+  3. **Documented, stable device identifier** (hardware-anchored where possible and recorded in the Licensee’s asset ledger) as a last resort.
+- **No MAC Address Reliance:** Network **MAC addresses must not be used** as a device identity under this License because MAC addresses can be altered or spoofed in software.
 - Reflashing storage/SD cards or updating firmware on the **same physical board** does **not** require a new contribution; replacing the physical board or SoC requires a **new USD 11.00+ bank transfer**.
 
-### 5.3 Virtual Machines (VM BIOS / System UUID)
-- For persistent **Virtual Machines** (e.g., VMware, KVM, Hyper-V, Proxmox), each VM Copy is bound to its **persistent VM BIOS/System UUID** (or, if none is exposed, the underlying physical host’s **Motherboard ID / CPU ID** combined with the registered VM instance identifier in the Licensee’s ledger).
-- Routine VM restarts, OS patches, or snapshots on the **same persistent VM UUID** do **not** require a new contribution. Cloning a VM to create an additional VM, or migrating/re-creating a VM with a **new VM UUID / new underlying physical Motherboard ID**, requires a **new USD 11.00+ bank transfer** per new Copy.
+### 5.3 Virtual Machines (VM BIOS / System UUID, Proxmox Migration, and Cloned VMs)
+- **Persistent Virtual Machines:** Each persistent **Virtual Machine** (e.g., Proxmox, VMware, KVM, Hyper-V) is bound to its **persistent VM BIOS/System UUID** (if unique and persistent), or, if no unique VM UUID is exposed, to the underlying physical host’s **Motherboard ID / CPU ID** paired with the registered VM ID in the Licensee’s asset ledger.
+- **Proxmox & Hypervisor VM Migration:**
+  - *Single-Instance Migration Preserving VM UUID:* Migrating a single running or stopped VM across cluster hosts (such as Proxmox live or scheduled migration) requires **no new contribution** **if and only if** the VM retains the **same persistent VM BIOS/System UUID**, no parallel copy continues running on the source host, and the VM was licensed by its VM UUID rather than a host Motherboard ID.
+  - *Migration Changing VM UUID or Host-Bound VMs:* If a migration assigns a **new VM BIOS/System UUID**, runs concurrent copies, or moves a VM whose license was bound to the physical host’s **Motherboard ID / CPU ID** onto a different physical motherboard/CPU host, a **new USD 11.00+ bank transfer** is required.
+- **Cloned VMs Always Require a New Contribution:** Cloning a VM to create an additional active VM instance—even if a user manually attempts to keep the same guest settings or MAC—creates a separate independent Copy and **always requires a separate USD 11.00+ bank transfer**.
+- Routine VM reboots, OS updates, or snapshots restored back onto the **same single persistent VM** do **not** require a new contribution.
 
-### 5.4 Cloud Servers (Persistent Cloud Instance ID / Bare-Metal Host)
-- In public cloud environments (e.g., AWS, Azure, GCP) where physical motherboard and CPU IDs are abstracted by the hypervisor, each cloud server is bound to its **persistent Cloud Instance ID** (or cloud provider VM Resource ID), or to the **physical Motherboard ID** for dedicated bare-metal cloud servers.
-- Provider-managed underlying host maintenance or live-migration that preserves the **same Cloud Instance ID** does **not** require a new contribution. Provisioning **new/additional Cloud Instance IDs** (such as horizontal scaling) or replacing an instance with a new Cloud Instance ID requires a **new USD 11.00+ bank transfer** per new instance.
+### 5.4 Cloud Servers & Cloud Disaster Recovery (Cloud DR)
+- **Cloud Server Binding:** In public cloud environments (e.g., AWS, Azure, GCP) where physical hardware IDs are abstracted, each cloud server is bound to its **persistent Cloud Instance ID** (or cloud provider VM Resource ID), or to the physical **Motherboard ID** for dedicated bare-metal cloud servers. Provider-managed host maintenance or live-migration preserving the **same Cloud Instance ID** does **not** require a new contribution; provisioning **new/additional Cloud Instance IDs** or replacing an instance with a new Cloud Instance ID requires a **new USD 11.00+ bank transfer** per new instance.
+- **Cloud Disaster Recovery (DR):**
+  - *Cold / Dormant DR Backups & Snapshots:* Unstarted snapshots, AMIs, or offline DR volumes do **not** require a Copy contribution while inactive.
+  - *Warm / Active Standby DR Instances:* Any standby cloud instance kept running or actively executing the Work requires its own separate **USD 11.00+ bank transfer**.
+  - *Active DR Failover Activation:* If a primary cloud instance fails and DR failover launches a **new Cloud Instance ID** to run the Work, that new DR Cloud Instance ID requires a **USD 11.00+ bank transfer** (except where covered within pre-licensed **Concurrent Active Slots** under Section 5.5(b)); automated emergency DR failover by a documented Organization qualifies for the **30-day cure period under Section 8.2** so disaster recovery is never operationally blocked.
 
-### 5.5 Docker Containers & Kubernetes Deployments
-- **Single Host / Docker Engine:** On a single physical machine, VM, or cloud server running Docker or standalone containers, the license binds to that **host machine’s Compute Identifier** (Section 5.1, 5.2, 5.3, or 5.4). Rebuilding, restarting, or upgrading containers of the Work on the **same licensed host** does **not** require a new contribution.
-- **Kubernetes & Orchestrated Clusters:** Because pods and containers are ephemeral and rescheduled across nodes, Kubernetes and orchestrated clusters are licensed **either**:
-  - **(a) Per Active Worker Node:** One Copy per Worker Node capable of running or executing the Work, bound to each Worker Node’s **Motherboard ID, CPU ID, VM UUID, or Cloud Instance ID**; **or**
-  - **(b) Per Peak Concurrent Active Replica / Node Slot (Autoscaling Clusters):** For dynamic/autoscaling clusters where node IDs rotate automatically, Organizations may license a fixed number of **Concurrent Active Replica/Node Slots** (N slots = N separate USD 11.00+ bank transfers logged in the cluster ledger). Routine pod restarts, rolling CI/CD deployments, and automatic node replacement **within the licensed N concurrent slots** do **not** require extra contributions; scaling active concurrent nodes or replicas **above N** requires a new USD 11.00+ bank transfer for each additional slot before scale-out.
+### 5.5 Docker Containers, Kubernetes Deployments, and Kubernetes Failover
+- **Single Host / Docker Engine:** On a single physical machine, embedded board, VM, or cloud server running Docker or standalone containers, the license binds to that **host machine’s Compute Identifier** (Section 5.1, 5.2, 5.3, or 5.4). Rebuilding, restarting, or upgrading containers of the Work on the **same licensed host** does **not** require a new contribution.
+- **Kubernetes & Orchestrated Clusters (Including Failover):** Because pods and containers are ephemeral and rescheduled across nodes, Kubernetes and orchestrated clusters are licensed **either**:
+  - **(a) Per Active Worker Node:** One Copy per Worker Node capable of scheduling or running the Work, bound to each Worker Node’s **Motherboard ID, Board/SoC Serial, VM BIOS/System UUID, or Cloud Instance ID**. Under **Kubernetes failover**, rescheduling pods onto another **already-licensed Worker Node** requires **no new contribution**; if cluster autoscaling or failover provisions a **new unlicensed Worker Node**, a **USD 11.00+ bank transfer** is required for that new node (eligible for the **30-day cure period under Section 8.2** if triggered automatically during failover); **or**
+  - **(b) Per Peak Concurrent Active Replica / Node Slot (Autoscaling & Failover Clusters):** Organizations may license a fixed number of **Concurrent Active Replica/Node Slots** (N slots = N separate USD 11.00+ bank transfers logged in the cluster ledger). Routine pod restarts, rolling CI/CD deployments, and **automatic Kubernetes failover** (rescheduling failed pods onto healthy or replacement nodes) **within the licensed N concurrent slots** require **zero additional contribution**; scaling active concurrent nodes or replicas **above N** requires a new USD 11.00+ bank transfer for each additional slot prior to scale-out.
 
 ### 5.6 Routine Non-Core Maintenance
 Routine component maintenance that does **not** change the applicable Compute Identifier above—such as RAM upgrades, disk/NVMe replacement, PSU replacement, or secondary NIC swaps—does **not** require an additional USD 11.00+ transfer.
 
 ---
 
-## 6. Commercial Source Code Use and Copyleft Redistribution
+## 6. Commercial Source Code Use and Share-Alike Redistribution (Publicly Available Source Code)
 
 ### 6.1 Internal Commercial & Enterprise Source Code Use
 Once the Mandatory Contribution (Section 4) is completed for a Copy, a Corporate or Individual Licensee **may**:
 - Inspect, compile, modify, integrate, and execute the source code commercially on that licensed Copy; and
 - Develop internal Derivative Works and integrations for internal business operations or enterprise production on licensed Copies, **without any obligation to publish internal-only modifications** that are not distributed externally.
 
-### 6.2 Redistribution Rules (Copyleft & Independent Recipient Licensing)
+### 6.2 Share-Alike Redistribution Rules & Non-OSI Classification
+*Note on Classification:* This License governs **Publicly Available Source Code Under the Urmi Licence (UYMH v2.0)** with permanent same-license share-alike redistribution rules. Because it prohibits commercial software resale and requires a per-copy mandatory contribution, **it is not an Open Source Initiative (OSI) Open Source Definition license**.
+
 If You distribute or transfer the Work or any Derivative Work externally to third parties or clients:
 1. **Same-License Mandate:** The Work and all Derivative Works must **always remain licensed exclusively under this Urmi “You Happy – Me Happy” License (UYMH v2.0)**. Relicensing under any proprietary or other open-source license is strictly prohibited.
 2. **Required Notices:** Every distributed copy must include an unmodified copy of this License (`licence.md`), all original copyright and attribution notices, and links to `https://github.com/shreebhattji/Urmi` and `https://urmic.org/noc/`.
@@ -189,24 +202,30 @@ Service Providers operate strictly as independent businesses and bear sole respo
 
 ## 8. Ownership, Administrative Error Cure Procedure, Termination, and Copyright Remedies
 
-### 8.1 Ownership Retained
-All copyright, title, and intellectual property rights in the Work remain exclusively with the Licensor.
+### 8.1 Ownership Retained & Carve-Out for Third-Party Components
+Copyright ownership and intellectual-property retention under this License apply **solely to original materials owned or controlled by the Licensor**. Any third-party libraries, dependencies, frameworks, tools, configurations, or components included with, linked by, or referenced alongside the Work remain the exclusive property of their respective copyright holders and remain governed by their own applicable licenses.
 
-### 8.2 Enterprise Cure Procedure for Good-Faith Administrative Errors
-Where an Organization maintains a documented internal compliance ledger under Section 4.1 and demonstrates good-faith adherence across its licensed deployments, if an **inadvertent administrative, clerical, or technical error** occurs (such as a missed ledger entry following a Motherboard ID swap, an automated cloud/Kubernetes scale-out discrepancy, a returned/failed bank wire, or missing recipient confirmation):
-1. **Written Notice:** The Licensor shall deliver written notice to the Organization identifying the specific affected Copy(ies) and discrepancy;
-2. **30-Day Cure Period:** The Organization shall have **thirty (30) calendar days** from receipt of written notice to cure the discrepancy by completing the required **USD 11.00+ bank transfer(s)** to Eligible Individual(s) under Section 4 (or permanently decommissioning the affected Copy(ies)) and delivering documented cure confirmation to the Licensor;
-3. **Effect of Timely Cure:** Upon full and timely cure within 30 calendar days, the Copy(ies) shall remain validly licensed without termination of compliant deployments.
+### 8.2 Enterprise Cure Procedure for Good-Faith Administrative and Clerical Errors
+Where an Organization or Service Provider maintains a documented internal compliance ledger under Section 4.1 (or standard billing records under Section 7.3) and demonstrates good-faith adherence across its operations, if an **inadvertent administrative, clerical, or technical discrepancy** occurs—such as:
+- A missed ledger entry or delayed contribution following a Motherboard ID swap, automated Cloud DR failover, or automated Kubernetes node scale-out;
+- A returned/failed bank wire or missing recipient declaration; or
+- An **accidental clerical or formatting omission on an invoice under Section 7.3** (for example, omitting the Urmi Licence disclosure line on an honest hardware/services invoice where no fee was charged for the software itself)—
+
+then the following cure procedure applies:
+1. **Written Notice:** The Licensor shall deliver written notice to the Organization or Service Provider identifying the specific affected Copy(ies), invoices, and discrepancy;
+2. **30-Day Cure Period:** The Organization or Service Provider shall have **thirty (30) calendar days** from receipt of written notice to fully cure the discrepancy by completing the required **USD 11.00+ bank transfer(s)** to Eligible Individual(s) under Section 4 (or permanently decommissioning the affected Copy(ies)), or issuing a corrected/amended invoice and written disclosure to the customer for an accidental Section 7.3 omission, and delivering documented cure confirmation to the Licensor;
+3. **Explicit Legal Effect of Timely Cure (Prospective Validity & Limited Retroactive Waiver):** Upon full and timely cure within 30 calendar days, **(a)** the affected Copy(ies) shall be validly licensed prospectively from the cure date, and **(b)** solely for that specific cured discrepancy, the Licensor grants a **retroactive waiver and ratification covering the inadvertent pre-cure period** so no copyright-infringement liability attaches to the cured error. Conversely, if the discrepancy is **not fully cured within 30 calendar days**, **no retroactive license or waiver applies**, and the entire period of unauthorized use remains unlicensed copyright infringement.
 
 ### 8.3 Immediate Termination for Uncured, Intentional, or Material Breaches
 All rights for affected Copy(ies) **terminate automatically and immediately without prior notice or cure period** if:
 - A Licensee **intentionally evades** Section 4 or deploys Copies in bad faith without establishing compliance processes;
-- An administrative discrepancy under Section 8.2 is **not fully cured within the 30-calendar-day cure period**;
-- The Licensee violates **Section 6.2** (Copyleft / relicensing) or **Section 7.1 / 7.3** (prohibited software sale, leasing, sublicensing, or deceptive invoicing); or
+- An administrative or clerical discrepancy under Section 8.2 is **not fully cured within the 30-calendar-day cure period**;
+- The Licensee violates **Section 6.2** (same-license redistribution / unauthorized relicensing);
+- A party engages in **prohibited software sale, leasing, sublicensing, or deliberately deceptive invoicing** (such as charging a disguised software fee or misrepresenting software charges as services/hardware in violation of **Section 7.1 / 7.3**); or
 - A repeated material breach occurs after prior cure notice.
 
 ### 8.4 Copyright Infringement Remedies
-Upon termination—or where the Condition Precedent in Section 4/Section 5 was never satisfied and no timely cure under Section 8.2 applies—You must immediately cease all copying, compilation, execution, and distribution of the affected Copy(ies) and delete all unauthorized copies. Any unauthorized or uncured use, copying, modification, or distribution constitutes **copyright infringement**, entitling the Licensor to injunctive relief, actual or statutory damages, account of profits, legal costs, and statutory/DMCA takedown remedies.
+Upon termination—or where the Condition Precedent in Section 4/Section 5 was never satisfied and no timely cure under Section 8.2 applies—You must immediately cease all copying, compilation, execution, and distribution of the affected Copy(ies) and delete all unauthorized copies. Any unauthorized or uncured use, copying, modification, or distribution constitutes **copyright infringement**, entitling the Licensor to seek injunctive relief, actual damages, an account of profits, legal costs, and—**where available under applicable law in the relevant jurisdiction**—statutory damages and statutory copyright takedown remedies (such as DMCA notice-and-takedown procedures in the United States, or equivalent statutory remedies under the Indian Copyright Act, 1957 and India’s Information Technology Act, 2000).
 
 ### 8.5 Compliant Downstream Recipients and No Waiver
 Termination of a distributor’s or Service Provider’s rights does not affect compliant downstream Licensees who independently satisfy Sections 4–7. Failure or delay in enforcing any right shall not constitute a waiver.
@@ -229,7 +248,7 @@ Termination of a distributor’s or Service Provider’s rights does not affect 
 4. **Entire License:** This License (together with `https://urmic.org/noc/` for Service Providers) constitutes the entire license governing the Work and supersedes prior informal summaries.
 5. **Governing Law & International Enforcement Venue:**
    - **Governing Law:** This License is governed by and construed in accordance with the substantive laws of **India** (including the Indian Copyright Act, 1957 and the Indian Contract Act, 1872), without regard to conflict-of-law principles; **provided that** questions of copyright infringement, statutory remedies, and injunctive relief arising outside India may additionally be governed by the mandatory copyright laws of the jurisdiction where enforcement is sought pursuant to international copyright treaties (including the Berne Convention and WIPO Copyright Treaty).
-   - **Jurisdiction & Venue:** Any legal action or proceeding brought **against** the Licensor or URMI Consortium (`urmic.org`) arising out of this License shall be brought exclusively in courts of competent jurisdiction in **Bhavnagar, Gujarat, India**. For copyright infringement or enforcement actions brought **by** the Licensor, the Licensor may bring suit in Bhavnagar, Gujarat, India, **or** in any court of competent jurisdiction worldwide where the infringing party is located or where infringement occurs.
+   - **Jurisdiction & Venue:** To the maximum extent permitted by applicable law (and without overriding any mandatory, non-waivable statutory venue protections under applicable local law), any legal action or proceeding brought **against** the Licensor or URMI Consortium (`urmic.org`) arising out of this License shall be brought exclusively in courts of competent jurisdiction in **Bhavnagar, Gujarat, India**. For copyright infringement or enforcement actions brought **by** the Licensor, the Licensor may bring suit in Bhavnagar, Gujarat, India, **or** in any court of competent jurisdiction worldwide where the infringing party is located or where infringement occurs.
 
 ---
 
