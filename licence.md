@@ -1,9 +1,9 @@
-# URMI “YOU HAPPY – ME HAPPY” LICENSE (UYMH v2.0)
+# URMI “YOU HAPPY – ME HAPPY” LICENSE (UYHMHv2.0)
 ## Publicly Available Source Code License (Individual & Enterprise-Ready)
 
 **Official License Repository:** https://github.com/shreebhattji/Urmi  
 **Official No Objection Certificate (NOC):** https://urmic.org/noc/  
-**Version:** 2.0 (Supersedes UYMH v1.0 Legal-Lite Summary)
+**Version:** UYHMHv2.0 (Supersedes UYMH v1.0 Legal-Lite Summary)
 
 ---
 
@@ -27,9 +27,9 @@ In the name, memory and honor of:
 
 ## 1. Preamble and Binding Acceptance
 
-This **Urmi “You Happy – Me Happy” License (UYMH v2.0)** (“**License**”) is a legally binding copyright license agreement between the copyright holder or authorized licensor applying this License (“**Licensor**”, including URMI Consortium / `urmic.org` where applicable) and any natural person, corporation, enterprise, partnership, government agency, educational institution, system integrator, or service provider (“**Licensee**” or “**You**”).
+This **Urmi “You Happy – Me Happy” License (UYHMHv2.0)** (“**License**”) is a legally binding copyright license agreement between the copyright holder or authorized licensor applying this License (“**Licensor**”, including URMI Consortium / `urmic.org` where applicable) and any natural person, corporation, enterprise, partnership, government agency, educational institution, system integrator, or service provider (“**Licensee**” or “**You**”).
 
-By taking any affirmative act to download for deployment, install, copy, compile, execute, modify, deploy, or redistribute the Work or its source code, **You manifest Your binding acceptance of all terms, contribution obligations, bank-transfer rules, renewal terms (for Enterprise/Commercial Licensees), and conditions precedent of this License.**
+By taking any affirmative act to download for deployment, install, copy, compile, execute, modify, deploy, or redistribute the Work or its source code, **You manifest Your binding acceptance of all terms, contribution obligations, bank-transfer rules, annual renewal terms (for both Individual and Enterprise/Commercial Licensees), and conditions precedent of this License.**
 
 If You do not agree to these terms or fail to satisfy any **Condition Precedent** set forth herein, **no copyright license is granted to You**, and any reproduction, compilation, modification, execution, deployment, or distribution of the Work is strictly prohibited.
 
@@ -45,7 +45,7 @@ If You do not agree to these terms or fail to satisfy any **Condition Precedent*
 6. **“Qualifying Recipient”** means:
    - For **Enterprise Licensees**: strictly an **Unrelated Individual** under **Section 4.3**;
    - For **Individual Licensees**: an eligible living individual under **Section 4.4** (Options 1, 3, 4, or 7) **or** the specific personal-loan lender or recognized government treasury account expressly permitted solely for Individual Licensees under **Section 4.4** (Options 2, 5, or 6).
-7. **“Mandatory Contribution”** means a verifiable, bona fide **bank transfer** of **USD 11.00 or more, with no upper limit** on the amount transferred (or equivalent value in local currency), satisfying all requirements of **Section 4**.
+7. **“Mandatory Contribution”** means a verifiable, bona fide **bank transfer** of **USD 11.00 or more, with no upper limit** on the amount transferred (or equivalent value in local currency), satisfying all initial and annual renewal requirements of **Section 4**.
 8. **“Professional Services”** means lawful technical and commercial services performed in relation to the Work as recognized under the URMI Consortium No Objection Certificate (`https://urmic.org/noc/`), including software installation, configuration, system setup and deployment, hardware installation, hardware/software integration, server and system administration, maintenance, technical support, training, and consultancy.
 9. **“Service Provider”** means any individual, company, organization, system integrator, or contractor offering Professional Services or compatible hardware in connection with the Work under **Section 7** and `https://urmic.org/noc/`.
 
@@ -57,18 +57,18 @@ If You do not agree to these terms or fail to satisfy any **Condition Precedent*
 Subject strictly to **Your prior and continuing fulfillment of the Mandatory Contribution (Section 4)** and compliance with all terms of this License, the Licensor grants You a worldwide, non-exclusive, royalty-free (meaning zero fee is payable to the Licensor), **non-transferable** copyright license covering **UNLIMITED instances and deployments** (as set forth in **Section 5**) to:
 
 - **Commercial & Enterprise Source Code Use:** Inspect, compile, modify, integrate, execute, and use the source code and Derivative Works internally or in commercial production environments (for Enterprise Licensees maintaining an active annual 12-month license term under Section 4.3);
-- **Personal Use:** Install, study, compile, modify, and run the Work on unlimited personal devices (for Individual Licensees fulfilling Section 4.4); and
+- **Personal Use:** Install, study, compile, modify, and run the Work on unlimited personal devices (for Individual Licensees maintaining an active annual 12-month license term under Section 4.4); and
 - **Distribution (Share-Alike):** Copy and redistribute exact copies of the Work or Derivative Works strictly under **Section 6** and **Section 7**.
 
 ### 3.2 Clarification: Non-Transferability vs. Redistribution
-- **License Rights Are Non-Transferable:** Your license grant applies strictly to **You** (for Individual Licensees) or **Your licensed Enterprise legal entity** (for Enterprise Licensees), subject to the applicable individual or enterprise contribution conditions in **Section 4**. For Enterprise Licensees, the grant covers **unlimited internal instances** within that licensed legal entity during each active 12-month term as provided in **Section 5**. Your license grant (and the compliance credit of any Mandatory Contribution You made) may **not** be assigned, sold, leased, sublicensed, or transferred to another person, third-party client, or separate legal entity.
+- **License Rights Are Non-Transferable:** Your license grant applies strictly to **You** (for Individual Licensees) or **Your licensed Enterprise legal entity** (for Enterprise Licensees), subject to the applicable individual or enterprise annual contribution conditions in **Section 4**. During each active 12-month term, the grant covers **unlimited personal devices** (for Individual Licensees) or **unlimited internal instances** within that licensed legal entity (for Enterprise Licensees) as provided in **Section 5**. Your license grant (and the compliance credit of any Mandatory Contribution You made) may **not** be assigned, sold, leased, sublicensed, or transferred to another person, third-party client, or separate legal entity.
 - **Redistribution Grants a Fresh Conditional License to Recipients:** Distributing copies of the Work or Derivative Works under Section 6.2 passes along the software under this License—it does **not** transfer Your own license. Instead, each recipient legal entity or individual receives a **separate, independent conditional license offer directly from the Licensor**, which takes effect only if and when that recipient independently satisfies **Section 4**.
 
 ### 3.3 Condition Precedent — Failure to Spend Constitutes Copyright Infringement
-**Completion of the Mandatory Contribution of USD 11.00 or more via qualifying bank transfer (Section 4)—including timely annual renewal for Enterprise Licensees under Section 4.3—is an express condition precedent and substantive limitation on the scope of the copyright license grant, and not merely an independent contractual covenant.**
+**Completion of the Mandatory Contribution of USD 11.00 or more (with no upper limit) via qualifying bank transfer (Section 4)—including timely annual renewal every twelve (12) months for both Individual Licensees (Section 4.4) and Enterprise Licensees (Section 4.3)—is an express condition precedent and substantive limitation on the scope of the copyright license grant, and not merely an independent contractual covenant.**
 
 Accordingly:
-- **No License Without Contribution or Renewal:** If You do not complete the required **USD 11.00 or more** bank transfer in accordance with Section 4 (or if an Enterprise Licensee fails to complete its annual 12-month renewal transfer), **NO copyright license or permission of any kind is granted to You (or Your license automatically expires upon the end of the 12-month term).**
+- **No License Without Contribution or Renewal:** If You do not complete the required **USD 11.00 or more (no upper limit)** bank transfer in accordance with Section 4 (or if You—whether an Individual Licensee or an Enterprise Licensee—fail to complete Your annual 12-month renewal transfer), **NO copyright license or permission of any kind is granted to You (or Your license automatically expires upon the end of the 12-month term).**
 - **Actionable Copyright Infringement:** Except where timely and fully cured (with limited retroactive waiver for that specific discrepancy) under the enterprise administrative-error cure procedure in **Section 8.2**, any copying, compilation, installation, execution, commercial use, modification, or distribution of the Work without an active, funded Mandatory Contribution under Section 4 is **unlicensed and constitutes an actionable violation and infringement of copyright** under applicable national copyright laws (including, where applicable, the Indian Copyright Act, 1957) and international copyright treaties (including the Berne Convention and WIPO Copyright Treaty), in addition to a material breach of this License.
 
 ---
@@ -97,8 +97,8 @@ To license the Work across **UNLIMITED instances** for an **annual term of twelv
 3. **Unconditional Gift (No Consideration in Return):** The transfer must be a genuine, unconditional, non-recourse gift/assistance directly to that Unrelated Individual—never a payment for goods, services, wages, vendor invoices, or commercial favors.
 4. **Enterprise Compliance Screening:** Enterprise Licensees may conduct standard **anti-bribery/anti-corruption (ABAC), sanctions, PEP, and AML/KYC verification** on the recipient Unrelated Individual prior to executing the bank transfer.
 
-### 4.4 Individual (Natural Person) Licensees ONLY (Personal Use — No Renewal)
-*The following ascending-order options (1 through 7) apply **strictly and exclusively to Individual Licensees** using the Work personally—**not** to Enterprise or Commercial Licensees.* An Individual Licensee must complete one verifiable **USD 11.00 or more (no upper limit) bank transfer** in **ascending priority order (1 through 7)** as applicable (with **no NGO donations** permitted). **Once completed by an Individual Licensee, no annual renewal is required for that individual’s ongoing personal use.**
+### 4.4 Individual (Natural Person) Licensees ONLY (Personal Use — Annual 12-Month Renewal)
+*The following ascending-order options (1 through 7) apply **strictly and exclusively to Individual Licensees** using the Work personally—**not** to Enterprise or Commercial Licensees.* To license the Work across **unlimited personal devices** for an **annual term of twelve (12) months**, an Individual Licensee must complete one verifiable **USD 11.00 or more (no upper limit) bank transfer** every **twelve (12) months** in **ascending priority order (1 through 7)** as applicable (with **no NGO donations** permitted). Each Individual payment licenses the Individual Licensee for **twelve (12) consecutive months** from the date of bank transfer (or consecutively from the end of the current 12-month term if renewed up to 30 days early). To continue using, running, compiling, or deploying the Work after each 12-month period, the Individual Licensee **must execute a renewal bank transfer of USD 11.00 or more (no upper limit)** in accordance with this Section 4.4 (respecting the limit of at most one transfer per rolling 12-month period per recipient under Section 4.1).
 
 **Priority Fallback Rule:** *Where an earlier-priority recipient does not exist, is unavailable, is legally ineligible, or cannot receive a qualifying transfer because of the rolling 12-month recipient restriction (Section 4.1), the Individual Licensee may proceed to the next applicable priority in ascending order.*
 
@@ -112,14 +112,14 @@ To license the Work across **UNLIMITED instances** for an **annual term of twelv
 
 ### 4.5 Zero Payment to Licensor & Audit Record Retention
 - **No Payment to Licensor:** Neither the Licensor nor URMI Consortium (`urmic.org`) accepts any donation, royalty, or fee under this License. Transfers to the Licensor or `urmic.org` **do not** satisfy Section 4.
-- **Record Retention & Data Privacy (GDPR / DPDP Ready):** Licensees must retain internal bank transfer confirmation records (transaction date, bank reference/UTR, amount ≥ USD 11.00, and, for Enterprise Licensees, confirmation of recipient independence and active 12-month renewal dates) in accordance with standard accounting and data-protection laws. Licensees are **not** required to proactively upload personal banking details of recipients to `urmic.org`; in any lawful audit or copyright dispute, sensitive personal banking identifiers may be redacted to the extent required by applicable privacy laws (such as GDPR or India’s Digital Personal Data Protection Act), provided the bank transaction proof, amount, date, and confirmation of recipient independence remain verifiable.
+- **Record Retention & Data Privacy (GDPR / DPDP Ready):** Licensees must retain internal bank transfer confirmation records (transaction date, bank reference/UTR, amount ≥ USD 11.00, active 12-month renewal dates, and, for Enterprise Licensees, confirmation of recipient independence) in accordance with standard accounting and data-protection laws. Licensees are **not** required to proactively upload personal banking details of recipients to `urmic.org`; in any lawful audit or copyright dispute, sensitive personal banking identifiers may be redacted to the extent required by applicable privacy laws (such as GDPR or India’s Digital Personal Data Protection Act), provided the bank transaction proof, amount, date, and confirmation of recipient independence remain verifiable.
 
 ---
 
 ## 5. Scope of Deployment: Unlimited Instances (No Hardware-ID Restrictions)
 
 To support modern enterprise infrastructure and eliminate operational friction:
-- **Unlimited Instances & Hardware:** Once the Mandatory Contribution under Section 4 is satisfied (and kept current annually for Enterprise Licensees under Section 4.3), the License covers **UNLIMITED installations, copies, users, and active instances** operated by You across **any and all compute environments**, including:
+- **Unlimited Instances & Hardware:** Once the Mandatory Contribution under Section 4 is satisfied and kept current annually every twelve (12) months (under Section 4.3 for Enterprise Licensees or Section 4.4 for Individual Licensees), the License covers **UNLIMITED installations, copies, users, and active instances** operated by You across **any and all compute environments**, including:
   - Physical bare-metal servers and workstations (with no restriction on **motherboard replacements**, CPU upgrades, or hardware changes);
   - **Raspberry Pi and embedded / IoT devices** (with no board-serial or hardware-ID tracking required);
   - **Virtual Machines** (including **Proxmox** live/offline migrations and **cloned VMs**);
@@ -137,10 +137,10 @@ While an Enterprise Licensee’s annual 12-month Mandatory Contribution (Section
 - Develop internal Derivative Works and integrations for internal business operations, SaaS/hosted customer operations, or enterprise production, **without any obligation to publish internal-only modifications** that are not distributed externally.
 
 ### 6.2 Share-Alike Redistribution Rules, Third-Party Scope & Non-OSI Classification
-*Note on Classification:* This License governs **Publicly Available Source Code Under the Urmi Licence (UYMH v2.0)** with permanent same-license share-alike redistribution rules. Because it prohibits commercial software resale and requires a mandatory contribution (and annual renewal for Enterprise Licensees), **it is not an Open Source Initiative (OSI) Open Source Definition license**.
+*Note on Classification:* This License governs **Publicly Available Source Code Under the Urmi Licence (UYHMHv2.0)** with permanent same-license share-alike redistribution rules. Because it prohibits commercial software resale and requires an annual mandatory contribution (every 12 months for both Individual and Enterprise Licensees), **it is not an Open Source Initiative (OSI) Open Source Definition license**.
 
 If You distribute or transfer the Work or any Derivative Work externally to third parties or clients:
-1. **Same-License Mandate (Licensor-Owned Materials & Qualifying Derivatives Only):** The Work and all Derivative Works must **always remain licensed exclusively under this Urmi “You Happy – Me Happy” License (UYMH v2.0)**. Relicensing under any proprietary or other open-source license is strictly prohibited. **Clarification for Third-Party Components:** This share-alike mandate applies strictly to **Licensor-owned materials (`Work`) and qualifying `Derivative Works` thereof**—it does **not** apply to independent third-party libraries, codecs, frameworks, or components distributed alongside or linked with the Work, which remain governed exclusively by their own original licenses under **Section 8.1**.
+1. **Same-License Mandate (Licensor-Owned Materials & Qualifying Derivatives Only):** The Work and all Derivative Works must **always remain licensed exclusively under this Urmi “You Happy – Me Happy” License (UYHMHv2.0)**. Relicensing under any proprietary or other open-source license is strictly prohibited. **Clarification for Third-Party Components:** This share-alike mandate applies strictly to **Licensor-owned materials (`Work`) and qualifying `Derivative Works` thereof**—it does **not** apply to independent third-party libraries, codecs, frameworks, or components distributed alongside or linked with the Work, which remain governed exclusively by their own original licenses under **Section 8.1**.
 2. **Required Notices:** Every distributed copy must include an unmodified copy of this License (`licence.md`), all original copyright and attribution notices, and links to `https://github.com/shreebhattji/Urmi` and `https://urmic.org/noc/`.
 3. **Modification Notices:** Modified files must bear clear notices indicating the changes made and the date of modification.
 4. **Independent Recipient Compliance & SaaS / Hosted Services Distinction:** Redistribution does not transfer Your license to the recipient. Whether a third-party customer or client requires an independent license under **Section 4** depends strictly on how the Work is delivered or operated:
@@ -169,7 +169,7 @@ Permitted Professional Services include software installation, configuration, sy
 Service Providers may sell compatible hardware alongside the Work. Consistent with `https://urmic.org/noc/`, **all customer invoices and commercial agreements involving the Work must clearly separate**:
 1. **Hardware Charges:** Price of physical hardware or equipment supplied;
 2. **Professional Service Charges:** Fees for installation, configuration, integration, administration, maintenance, support, training, or consultancy;
-3. **Software Licence:** An explicit statement that the software is provided free of software-license fee under the **Urmi “You Happy – Me Happy” License** (`https://github.com/shreebhattji/Urmi`), and is **not** sold, leased, sublicensed, or resold.
+3. **Software Licence:** An explicit statement that the software is provided free of software-license fee under the **Urmi “You Happy – Me Happy” License (UYHMHv2.0)** (`https://github.com/shreebhattji/Urmi`), and is **not** sold, leased, sublicensed, or resold.
 
 ### 7.4 Independent Business Responsibility and No Agency
 Service Providers operate strictly as independent businesses and bear sole responsibility for their customers, invoices, hardware warranties, service work, taxes, permits, and legal compliance. Neither this License nor the NOC creates an employment, agency, franchise, joint venture, or partnership relationship with Urmic.org or the Licensor, and Service Providers must not make commitments on behalf of Urmic.org without written authorization.
@@ -217,7 +217,7 @@ Termination of a distributor’s or Service Provider’s rights does not affect 
 
 ## 10. General Legal Provisions, Governing Law, and International Enforcement
 
-1. **Harmonious Construction with Urmic.org NOC:** This License and `https://urmic.org/noc/` shall be construed harmoniously so that paid Professional Services and compatible hardware sales are permitted under Section 7 while bank-transfer contribution compliance, annual Enterprise renewal, and prohibitions on selling the software itself remain strictly enforceable.
+1. **Harmonious Construction with Urmic.org NOC:** This License and `https://urmic.org/noc/` shall be construed harmoniously so that paid Professional Services and compatible hardware sales are permitted under Section 7 while bank-transfer contribution compliance, annual Individual and Enterprise renewal, and prohibitions on selling the software itself remain strictly enforceable.
 2. **Severability & Survival:** If any provision is held invalid or unenforceable, the remaining provisions remain in full force, and the affected provision shall be reformed to the minimum extent necessary to preserve its intent. Sections 3.2, 3.3, 7.1, 7.4, 8, 9, and 10 survive termination.
 3. **Compliance with Laws:** Each Licensee is solely responsible for ensuring its bank transfer and use of the Work comply with applicable local tax, banking, anti-bribery, sanctions, and export-control laws.
 4. **Entire License:** This License (together with `https://urmic.org/noc/` for Service Providers) constitutes the entire license governing the Work and supersedes prior informal summaries.
@@ -250,4 +250,4 @@ I wish every soul a life with good health, happy family, mighty power, highest r
 
 — *With faith and hope*
 
-**Notice:** We do not accept any kind of donation in any way or in any manner.
+**Notice:** We do not accept any kind of contribution in any way or in any manner.
