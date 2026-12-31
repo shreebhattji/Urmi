@@ -41,6 +41,28 @@ Publicly available source code under [licence.md](licence.md) (non-OSI share-ali
 
 ---
 
+## Translations (Enterprise Informational Reference)
+
+The authoritative, legally binding text is the English version ([licence.md](licence.md), Section 10(6)). The following full translations are provided for enterprise legal, CFO, and compliance review convenience; in any conflict, the English [licence.md](licence.md) governs and prevails:
+
+| Language | Native Name | License File |
+|---|---|---|
+| Hindi | हिन्दी | [translations/licence.hi.md](translations/licence.hi.md) |
+| Gujarati | ગુજરાતી | [translations/licence.gu.md](translations/licence.gu.md) |
+| Marathi | मराठी | [translations/licence.mr.md](translations/licence.mr.md) |
+| Tamil | தமிழ் | [translations/licence.ta.md](translations/licence.ta.md) |
+| Bengali | বাংলা | [translations/licence.bn.md](translations/licence.bn.md) |
+| Spanish | Español | [translations/licence.es.md](translations/licence.es.md) |
+| French | Français | [translations/licence.fr.md](translations/licence.fr.md) |
+| German | Deutsch | [translations/licence.de.md](translations/licence.de.md) |
+| Portuguese | Português | [translations/licence.pt.md](translations/licence.pt.md) |
+| Japanese | 日本語 | [translations/licence.ja.md](translations/licence.ja.md) |
+| Chinese (Simplified) | 简体中文 | [translations/licence.zh-CN.md](translations/licence.zh-CN.md) |
+| Arabic | العربية | [translations/licence.ar.md](translations/licence.ar.md) |
+| Korean | 한국어 | [translations/licence.ko.md](translations/licence.ko.md) |
+
+---
+
 ## What about me ... ??? hmmmmmmm
 
 To achieve any goal in life, anyone needs to have two main things: **"GOOD KARMA"** and **"BLESSINGS"**.  
